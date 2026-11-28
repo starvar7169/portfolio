@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anoushka Vats — Growth strategy for founders</title>
+<meta name="description" content="Growth strategy, partnerships and market research for founders, measured in real numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101820;--paper:#F5F6F3;--teal:#0E5A5A;--sand:#F7D58E;--mist:#CBD3CF;--muted:#44545A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","IBM Plex Sans",system-ui,sans-serif;line-height:1.1;margin:0}
+p{margin:0 0 8px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.dim{color:var(--muted);font-size:.92rem}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px;gap:16px;flex-wrap:wrap}
+header strong{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+nav a{margin-left:20px;text-decoration:none;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+.hero{padding:56px 0 40px}
+.hero h1{font-size:clamp(2.3rem,6.4vw,4.4rem);font-weight:700;max-width:19ch;letter-spacing:-.02em}
+.hero .intro{font-size:1.2rem;max-width:58ch;margin-top:24px}
+.hero .open{margin-top:16px;color:var(--teal);font-weight:600}
+.ledger{padding-bottom:40px}
+.row{display:grid;grid-template-columns:200px 1fr;gap:8px 24px;padding:18px 0;border-top:2px solid var(--ink);align-items:baseline}
+.row .fig{font-family:"Bricolage Grotesque",sans-serif;font-size:2.4rem;font-weight:700;color:var(--teal);line-height:1}
+.row .lab{font-weight:600}
+section.block{padding:64px 0}
+section.block h2{font-size:2rem;margin-bottom:8px}
+.lead{max-width:60ch;margin-bottom:28px}
+.entry{display:grid;grid-template-columns:260px 1fr;gap:12px 32px;padding:26px 0;border-top:1px solid var(--mist)}
+.entry h3{font-size:1.35rem}
+dl{margin:0}
+dt{font-weight:600}
+dd{margin:0 0 12px;max-width:62ch}
+.impact{background:var(--teal);color:var(--paper)}
+.impact .dim{color:#D6E4E1}
+.impact .entry{border-color:rgba(245,246,243,.3)}
+.impact dt{color:var(--sand)}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-top:1px solid var(--mist)}
+.timeline b{font-family:"Bricolage Grotesque",sans-serif}
+.now{border-left:5px solid var(--teal);padding:4px 0 4px 20px;max-width:62ch}
+.now h2{font-size:1.4rem}
+footer{background:var(--ink);color:var(--paper);padding:48px 0}
+footer h2{font-size:1.8rem;margin-bottom:12px}
+footer a{margin-right:24px}
+.err{padding:48px 24px;max-width:640px;margin:0 auto;font-weight:600}
+@media (max-width:680px){.row,.entry,.timeline li{grid-template-columns:1fr}.row .fig{font-size:2rem}nav a{margin:0 16px 0 0}}
+</style>
+</head>
+<body>
+<div id="app"><p class="err">Loading…</p></div>
+<script>
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const app=document.getElementById('app');
+
+function entry(e){
+  const a=el('article','entry'),m=el('div'),b=el('div');
+  m.append(el('h3','',e.org));
+  if(e.role)m.append(el('p','',e.role));
+  if(e.period)m.append(el('p','dim',e.period));
+  if(e.summary)b.append(el('p','',e.summary));
+  const dl=el('dl');
+  [['Problem',e.problem],['Move',e.move],['Result',e.result]].forEach(([k,v])=>{if(v)dl.append(el('dt','',k),el('dd','',v))});
+  if(dl.children.length)b.append(dl);
+  if(e.tools)b.append(el('p','dim','Tools: '+e.tools));
+  a.append(m,b);return a;
+}
+function block(id,cls,title,lead){
+  const s=el('section','block '+(cls||''));s.id=id;
+  const w=el('div','wrap');w.append(el('h2','',title));
+  if(lead)w.append(el('p','lead',lead));
+  s.append(w);return [s,w];
+}
+
+function render(d){
+  document.title=d.name+' — '+d.role;
+  app.textContent='';
+  const hd=el('header'),hw=el('div','wrap'),nav=el('nav');
+  hw.append(el('strong','',d.name));
+  [['Work','#work'],['Purpose','#purpose'],['Timeline','#timeline'],['Contact','#contact']].forEach(([t,h])=>{const a=el('a','',t);a.href=h;nav.append(a)});
+  hw.append(nav);hd.append(hw);
+
+  const hero=el('div','wrap hero');
+  hero.append(el('h1','',d.headline),el('p','intro',d.intro));
+  if(d.openTo)hero.append(el('p','open',d.openTo));
+
+  const led=el('div','wrap ledger');
+  d.numbers.forEach(n=>{
+    const r=el('div','row'),r2=el('div');
+    r2.append(el('p','lab',n.label));
+    if(n.context)r2.append(el('p','dim',n.context));
+    r.append(el('div','fig',n.figure),r2);led.append(r);
+  });
+
+  const [work,ww]=block('work','','Work',d.workIntro);
+  d.work.forEach(e=>ww.append(entry(e)));
+
+  const [imp,iw]=block('purpose','impact','Purpose',d.impactIntro);
+  d.impact.forEach(e=>iw.append(entry(e)));
+
+  const [tl,tw]=block('timeline','','Timeline');
+  const ul=el('ul','timeline');
+  d.timeline.forEach(t=>{const li=el('li');li.append(el('b','',t.when),el('span','',t.what));ul.append(li)});
+  tw.append(ul);
+
+  const nowS=el('section','block'),nw=el('div','wrap'),nb=el('div','now');
+  nb.append(el('h2','','Now'),el('p','dim','Updated '+d.now.date),el('p','',d.now.text));
+  nw.append(nb);nowS.append(nw);
+
+  const ft=el('footer'),fw=el('div','wrap');ft.id='contact';
+  fw.append(el('h2','',d.contact.heading));
+  d.contact.links.forEach(l=>{const a=el('a','',l.label);a.href=l.url;fw.append(a)});
+  fw.append(el('p','dim','© '+d.name));
+  ft.append(fw);
+
+  app.append(hd,hero,led,work,imp,tl,nowS,ft);
+}
+
+fetch('content.json')
+  .then(r=>{if(!r.ok)throw new Error('The file content.json was not found next to index.html.');return r.text()})
+  .then(t=>{let d;try{d=JSON.parse(t)}catch(e){throw new Error('content.json has a typo, usually a missing comma or quote. Details: '+e.message)}render(d)})
+  .catch(e=>{app.textContent='';app.append(el('p','err',e.message))});
+</script>
+</body>
+</html>
