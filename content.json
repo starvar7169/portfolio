@@ -1,84 +1,175 @@
 {
   "name": "Anoushka Vats",
-  "role": "Growth strategy for founders",
+  "role": "Growth, GTM & business strategy",
+  "metaDescription": "Growth strategy, go-to-market execution, research and business-building across B2B SaaS, AI and impact-led ventures.",
   "hello": "hello, I’m",
-  "headline": "I turn founders’ hunches into growth plans backed by numbers.",
-  "intro": "I sit next to founders while the questions are still messy: who to sell to, what to build next, what the numbers are really saying. Then I turn the answers into a plan the team can actually run.",
-  "openTo": "Open to full-time roles, and to freelance or contract projects with founders.",
-
-  "numbers": [
-    { "figure": "50+", "label": "BFSI accounts in pipeline", "context": "A new vertical for Agentic Universe, entered through growth strategy." },
-    { "figure": "₹2 Cr", "label": "MRR pipeline" },
-    { "figure": "7", "label": "proofs of concept" },
-    { "figure": "25", "label": "accounts a week", "context": "Reached through an account-based outreach engine built on Google Apps Script." }
+  "headline": "I turn messy business questions into clear growth moves, then build the systems to make them happen.",
+  "intro": "I work across growth, go-to-market strategy and execution. From understanding where a business can win to building the outreach, partnerships and operating rhythms that move it forward, I like connecting the commercial question to the work that follows.",
+  "openTo": "Open to full-time opportunities, and thoughtful freelance or consulting projects.",
+  "capabilities": [
+    "Growth strategy",
+    "Marketing",
+    "B2B SaaS",
+    "AI & automation",
+    "Go-to-market",
+    "ESG & impact"
   ],
-
   "workTitle": "The receipts",
-  "workIntro": "Strategy first, then the systems that make it run every week. Tap Problem, Move or Result on any card.",
-  "impactTitle": "The part closest to my heart",
-  "pathTitle": "How I got here",
+  "workIntro": "A closer look at the roles where I have worked on commercial problems, growth systems and getting things moving.",
   "work": [
     {
-      "org": "Agentic Universe",
+      "title": "Agentic Universe",
+      "label": "B2B AI · Insurance · Growth",
       "role": "Associate, Strategic Growth & Partnerships",
       "period": "Nov 2025 – present",
+      "summary": "Agentic Universe, formerly Formi, builds conversational agentic AI for insurance. My work has included shaping its entry into the BFSI vertical and developing the growth motion around target accounts.",
       "problem": "A conversational agentic AI company for insurance needed to enter a new vertical, BFSI, starting with the top-10 insurance accounts of India and Singapore.",
-      "move": "Wrote the growth strategy for that entry, built an account-based outreach engine, and worked partnerships with EY, KPMG and BCG.",
-      "result": "50+ BFSI accounts, a ₹2 Cr MRR pipeline and 7 proofs of concept.",
-      "tools": "Clay, Apollo, HubSpot, n8n, LinkedIn, Google Apps Script"
+      "move": "Developed the growth strategy for that entry, built an account-based outreach engine, and worked on partnerships with EY, KPMG and BCG.",
+      "result": "Built a pipeline of 50+ BFSI accounts, ₹2 Cr MRR pipeline and 7 proofs of concept.",
+      "metrics": [
+        { "figure": "50+", "label": "BFSI accounts in pipeline" },
+        { "figure": "₹2 Cr", "label": "MRR pipeline" },
+        { "figure": "7", "label": "proofs of concept" }
+      ],
+      "tools": ["Clay", "Apollo", "HubSpot", "n8n", "LinkedIn", "Google Apps Script"],
+      "tags": ["Growth strategy", "BFSI", "Partnerships", "Agentic AI"]
     },
     {
-      "org": "Thriftique",
-      "role": "Associate Consultant",
+      "title": "Thriftique",
+      "label": "Venture building · Sustainable fashion",
+      "role": "Ex-Founder & GTM Strategist",
       "period": "Nov 2024 – Aug 2025",
-      "summary": "A student-focused sustainable fashion and thrift marketplace, pre-incubated at AIC-MUJ. Add your outcome here: what you changed and what moved."
+      "summary": "A student-focused sustainable fashion and thrift marketplace, pre-incubated at AIC-MUJ. I worked on building the venture and shaping its go-to-market direction.",
+      "tags": ["Founder experience", "GTM", "ESG", "Marketplace"]
     },
     {
-      "org": "Research and playbooks",
-      "period": "Ongoing",
-      "summary": "A published market research paper on AI as a service, and a 30-case-study consulting playbook with real data across insurance, enterprise AI, healthcare, sales and GTM, supply chain, CX, fintech and HR."
+      "title": "Sunstone",
+      "label": "Education · Business development",
+      "role": "Business Development Intern",
+      "period": "Jun 2024",
+      "tags": ["Business development"]
     }
   ],
-
-  "impactIntro": "Not everything I’ve built is for a pipeline. These projects started from a social problem and were built as businesses that could carry the fix.",
-  "impact": [
+  "projectsTitle": "Research & projects",
+  "projectsIntro": "Work beyond the three roles above: research, independent builds and earlier projects. Some are completed chapters; others are pieces of work I continue to develop and document.",
+  "projects": [
     {
-      "org": "Dhi",
-      "role": "Enactus project",
-      "period": "2023 – 2025",
-      "problem": "Rural communities miss out on government schemes and basic financial knowledge.",
-      "move": "A SaaS platform that teaches both through gamified learning, and links people to healthcare facilities.",
-      "result": "Add your reach or outcome here."
+      "title": "AI as a Service (AIaaS)",
+      "label": "Market research",
+      "period": "Research publication",
+      "summary": "Published market research on AI as a Service, exploring the space as an emerging business and technology model.",
+      "tags": ["AI", "Market research", "Business models"]
     },
     {
-      "org": "Parivartana",
-      "role": "Enactus project",
+      "title": "GTM automation engine",
+      "label": "Automation · Account-based outreach",
+      "period": "Applied growth project",
+      "summary": "Built an account-based outreach engine using Google Apps Script to systematise prospecting and weekly account reach.",
+      "result": "The workflow reached 25 accounts a week.",
+      "metrics": [
+        { "figure": "25", "label": "accounts reached per week" }
+      ],
+      "tools": ["Google Apps Script", "Account-based outreach"],
+      "tags": ["GTM", "Automation", "Sales operations"]
+    },
+    {
+      "title": "Dhi",
+      "label": "Earlier project · Enactus",
       "period": "2023 – 2025",
-      "problem": "Grade-7 plastic rarely gets recycled.",
-      "move": "Turned it into coasters, laptop pouches and other products.",
-      "result": "Add your reach or outcome here."
+      "problem": "Rural communities can miss out on government schemes and access to basic financial knowledge.",
+      "move": "A SaaS platform designed to teach through gamified learning and connect people to healthcare facilities.",
+      "tags": ["Social impact", "SaaS", "Financial literacy", "Healthcare"],
+      "status": "Earlier project"
+    },
+    {
+      "title": "Parivartana",
+      "label": "Earlier project · Enactus",
+      "period": "2023 – 2025",
+      "problem": "Grade-7 plastic is difficult to recycle through conventional routes.",
+      "move": "Explored ways to turn the material into useful products, including coasters and laptop pouches.",
+      "tags": ["Circular economy", "ESG", "Product development"],
+      "status": "Earlier project"
+    },
+    {
+      "title": "Hybrid Quantum-Classical Machine Learning Optimization using GPU-Accelerated Variational Circuits",
+      "label": "Research publication",
+      "summary": "Research publication on hybrid quantum-classical machine learning optimisation using GPU-accelerated variational circuits.",
+      "tags": ["Machine learning", "Quantum computing", "Research"],
+      "link": {
+        "label": "View publication on ResearchGate",
+        "url": "https://www.researchgate.net/publication/397599793_Hybrid_Quantum-Classical_Machine_Learning_Optimization_using_GPU-Accelerated_Variational_Circuits"
+      }
     }
   ],
-
-  "timeline": [
-    { "when": "2022", "what": "Started a B.Tech in Data Science and Engineering at Manipal University Jaipur." },
-    { "when": "2023", "what": "Joined Enactus and began Dhi and Parivartana." },
-    { "when": "Jun 2024", "what": "Business Development Intern at Sunstone." },
-    { "when": "Nov 2024", "what": "Associate Consultant at Thriftique." },
-    { "when": "Nov 2025", "what": "Joined Agentic Universe as an AI Consultant intern." },
-    { "when": "2026", "what": "Completed my B.Tech and became a full-time Associate, Strategic Growth & Partnerships." }
-  ],
-
-  "now": {
-    "date": "November 2026",
-    "text": "Deepening the BFSI growth work in India and Singapore, and building a GTM automation engine in my own time."
+  "caseStudiesTitle": "Case studies",
+  "caseStudiesIntro": "A growing body of work that shows how I break down business problems, evaluate the evidence and connect recommendations to execution. This section is part of the story now; individual case write-ups can be added over time.",
+  "caseStudyPlaybook": {
+    "count": "30",
+    "title": "The consulting playbook",
+    "summary": "A 30-case-study consulting playbook built around real data across insurance, enterprise AI, healthcare, sales and GTM, supply chain, customer experience, fintech and HR.",
+    "themes": ["Insurance", "Enterprise AI", "Healthcare", "Sales & GTM", "Supply chain", "CX", "Fintech", "HR"]
   },
-
+  "caseStudies": [],
+  "thinkingTitle": "Food for thought",
+  "thinkingIntro": "A few questions I keep coming back to. Not polished answers or definitive takes, just the business questions worth sitting with.",
+  "thoughts": [
+    {
+      "question": "When a B2B pipeline slows down, is the problem really lead volume?",
+      "note": "It may begin much earlier: the market being pursued, the account list, the positioning, or whether the problem is urgent enough for a buyer to act."
+    },
+    {
+      "question": "What makes an AI product a business, rather than just an impressive demo?",
+      "note": "The interesting questions sit around a repeatable use case, measurable value, adoption, trust, integration and a buyer who can justify the spend."
+    },
+    {
+      "question": "How do you make an impact-led idea commercially durable?",
+      "note": "A worthwhile problem is only the beginning. The model also has to make sense for the people it serves, the people who pay and the people who deliver it."
+    }
+  ],
+  "mediumBlurb": "For longer notes, observations and essays:",
+  "mediumUrl": "https://anoushka7169.medium.com",
+  "pathTitle": "How I got here",
+  "pathIntro": "A few chapters that shaped how I think about growth, business building and the work behind both.",
+  "timeline": [
+    {
+      "when": "2022",
+      "what": "Started a B.Tech in Data Science and Engineering at Manipal University Jaipur."
+    },
+    {
+      "when": "2023",
+      "what": "Joined Enactus and began working on Dhi and Parivartana."
+    },
+    {
+      "when": "Jun 2023",
+      "what": "Pothos · Content, SEO optimisation and copywriting."
+    },
+    {
+      "when": "Jun 2024",
+      "what": "Sunstone · Business Development Intern."
+    },
+    {
+      "when": "Nov 2024",
+      "what": "Thriftique · Ex-Founder & GTM Strategist."
+    },
+    {
+      "when": "Nov 2025",
+      "what": "Joined Agentic Universe (formerly Formi), initially as an AI Consultant Intern."
+    },
+    {
+      "when": "2026",
+      "what": "Completed my B.Tech and stepped into a full-time growth and partnerships role. What’s next? That chapter is still being written."
+    }
+  ],
   "contact": {
-    "heading": "Let’s work on something.",
+    "heading": "Let’s work on something meaningful.",
     "links": [
-      { "label": "Email", "url": "mailto:REPLACE-WITH-YOUR-EMAIL" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/REPLACE-WITH-YOUR-HANDLE" }
+      { "label": "Email", "url": "mailto:anoushkavats@gmail.com", "primary": true },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b253" }
     ]
-  }
+  },
+  "socials": [
+    { "label": "Medium", "url": "https://anoushka7169.medium.com" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b253" }
+  ],
+  "footerNote": "Built to evolve, not stay frozen."
 }
