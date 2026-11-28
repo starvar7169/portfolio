@@ -1,18 +1,22 @@
 {
   "name": "Anoushka Vats",
   "role": "Growth strategy for founders",
-  "headline": "I help founders find where the growth is, then turn it into revenue generating OS. ",
-  "intro": "I work with founders on real problems and real numbers: go-to-market strategy through marketing and sales, plus the market research that shows a team what to build next.",
+  "hello": "hello, I’m",
+  "headline": "I turn founders’ hunches into growth plans backed by numbers.",
+  "intro": "I sit next to founders while the questions are still messy: who to sell to, what to build next, what the numbers are really saying. Then I turn the answers into a plan the team can actually run.",
   "openTo": "Open to full-time roles, and to freelance or contract projects with founders.",
 
   "numbers": [
     { "figure": "50+", "label": "BFSI accounts in pipeline", "context": "A new vertical for Agentic Universe, entered through growth strategy." },
     { "figure": "₹2 Cr", "label": "MRR pipeline" },
-    { "figure": "10", "label": "proofs of concept" },
+    { "figure": "7", "label": "proofs of concept" },
     { "figure": "25", "label": "accounts a week", "context": "Reached through an account-based outreach engine built on Google Apps Script." }
   ],
 
-  "workIntro": "Strategy first, then the systems that make it run every week.",
+  "workTitle": "The receipts",
+  "workIntro": "Strategy first, then the systems that make it run every week. Tap Problem, Move or Result on any card.",
+  "impactTitle": "The part closest to my heart",
+  "pathTitle": "How I got here",
   "work": [
     {
       "org": "Agentic Universe",
@@ -39,20 +43,20 @@
   "impactIntro": "Not everything I’ve built is for a pipeline. These projects started from a social problem and were built as businesses that could carry the fix.",
   "impact": [
     {
-      "org": "Enactus - Dhi",
-      "role": "Program Manager",
+      "org": "Dhi",
+      "role": "Enactus project",
       "period": "2023 – 2025",
       "problem": "Rural communities miss out on government schemes and basic financial knowledge.",
       "move": "A SaaS platform that teaches both through gamified learning, and links people to healthcare facilities.",
-      "result": "Successfully scaled the mobile app to 14+ rural regions with 8k+ users achieved in a span of 2 weeks."
+      "result": "Add your reach or outcome here."
     },
     {
-      "org": "Enactus - Parivartana",
-      "role": "Research & Content",
+      "org": "Parivartana",
+      "role": "Enactus project",
       "period": "2023 – 2025",
       "problem": "Grade-7 plastic rarely gets recycled.",
       "move": "Turned it into coasters, laptop pouches and other products.",
-      "result": "Successfully delievered 100 recycled goods for a university conference."
+      "result": "Add your reach or outcome here."
     }
   ],
 
@@ -73,8 +77,8 @@
   "contact": {
     "heading": "Let’s work on something.",
     "links": [
-      { "label": "Email", "url": "mailto:anoushkavats71@gmail.com" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b25" }
+      { "label": "Email", "url": "mailto:REPLACE-WITH-YOUR-EMAIL" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/REPLACE-WITH-YOUR-HANDLE" }
     ]
   }
 }
