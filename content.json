@@ -1,0 +1,80 @@
+{
+  "name": "Anoushka Vats",
+  "role": "Growth strategy for founders",
+  "headline": "I help founders find where the growth is, then turn it into revenue generating OS. ",
+  "intro": "I work with founders on real problems and real numbers: go-to-market strategy through marketing and sales, plus the market research that shows a team what to build next.",
+  "openTo": "Open to full-time roles, and to freelance or contract projects with founders.",
+
+  "numbers": [
+    { "figure": "50+", "label": "BFSI accounts in pipeline", "context": "A new vertical for Agentic Universe, entered through growth strategy." },
+    { "figure": "₹2 Cr", "label": "MRR pipeline" },
+    { "figure": "10", "label": "proofs of concept" },
+    { "figure": "25", "label": "accounts a week", "context": "Reached through an account-based outreach engine built on Google Apps Script." }
+  ],
+
+  "workIntro": "Strategy first, then the systems that make it run every week.",
+  "work": [
+    {
+      "org": "Agentic Universe",
+      "role": "Associate, Strategic Growth & Partnerships",
+      "period": "Nov 2025 – present",
+      "problem": "A conversational agentic AI company for insurance needed to enter a new vertical, BFSI, starting with the top-10 insurance accounts of India and Singapore.",
+      "move": "Wrote the growth strategy for that entry, built an account-based outreach engine, and worked partnerships with EY, KPMG and BCG.",
+      "result": "50+ BFSI accounts, a ₹2 Cr MRR pipeline and 7 proofs of concept.",
+      "tools": "Clay, Apollo, HubSpot, n8n, LinkedIn, Google Apps Script"
+    },
+    {
+      "org": "Thriftique",
+      "role": "Associate Consultant",
+      "period": "Nov 2024 – Aug 2025",
+      "summary": "A student-focused sustainable fashion and thrift marketplace, pre-incubated at AIC-MUJ. Add your outcome here: what you changed and what moved."
+    },
+    {
+      "org": "Research and playbooks",
+      "period": "Ongoing",
+      "summary": "A published market research paper on AI as a service, and a 30-case-study consulting playbook with real data across insurance, enterprise AI, healthcare, sales and GTM, supply chain, CX, fintech and HR."
+    }
+  ],
+
+  "impactIntro": "Not everything I’ve built is for a pipeline. These projects started from a social problem and were built as businesses that could carry the fix.",
+  "impact": [
+    {
+      "org": "Enactus - Dhi",
+      "role": "Program Manager",
+      "period": "2023 – 2025",
+      "problem": "Rural communities miss out on government schemes and basic financial knowledge.",
+      "move": "A SaaS platform that teaches both through gamified learning, and links people to healthcare facilities.",
+      "result": "Successfully scaled the mobile app to 14+ rural regions with 8k+ users achieved in a span of 2 weeks."
+    },
+    {
+      "org": "Enactus - Parivartana",
+      "role": "Research & Content",
+      "period": "2023 – 2025",
+      "problem": "Grade-7 plastic rarely gets recycled.",
+      "move": "Turned it into coasters, laptop pouches and other products.",
+      "result": "Successfully delievered 100 recycled goods for a university conference."
+    }
+  ],
+
+  "timeline": [
+    { "when": "2022", "what": "Started a B.Tech in Data Science and Engineering at Manipal University Jaipur." },
+    { "when": "2023", "what": "Joined Enactus and began Dhi and Parivartana." },
+    { "when": "Jun 2024", "what": "Business Development Intern at Sunstone." },
+    { "when": "Nov 2024", "what": "Associate Consultant at Thriftique." },
+    { "when": "Nov 2025", "what": "Joined Agentic Universe as an AI Consultant intern." },
+    { "when": "2026", "what": "Completed my B.Tech and became a full-time Associate, Strategic Growth & Partnerships." }
+  ],
+
+  "now": {
+    "date": "November 2026",
+    "text": "Deepening the BFSI growth work in India and Singapore, and building a GTM automation engine in my own time."
+  },
+
+  "contact": {
+    "heading": "Let’s work on something.",
+    "links": [
+      { "label": "Email", "url": "mailto:anoushkavats71@gmail.com" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b25" }
+    ]
+  }
+}
