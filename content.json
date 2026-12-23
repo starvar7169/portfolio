@@ -1,38 +1,51 @@
 {
   "name": "Anoushka Vats",
-  "role": "Growth, GTM & business strategy",
-  "metaDescription": "Growth strategy, go-to-market execution, research and business-building across B2B SaaS, AI and impact-led ventures.",
-  "hello": "hello, I’m",
+  "role": "Growth, GTM & marketing",
+  "kicker": "Portfolio · Bengaluru · 2026",
+  "status": {
+    "label": "Available now",
+    "detail": "Open to full-time roles in growth, GTM, marketing and the founder’s office, and to freelance GTM-engineering projects."
+  },
   "headline": "I turn messy business questions into clear growth moves, then build the systems to make them happen.",
+  "headlineHighlight": "clear growth moves",
   "intro": "I work across growth, go-to-market strategy and execution. From understanding where a business can win to building the outreach, partnerships and operating rhythms that move it forward, I like connecting the commercial question to the work that follows.",
-  "openTo": "Open to full-time opportunities, and thoughtful freelance or consulting projects.",
+  "brief": [
+    { "key": "Focus", "value": "Growth · GTM · Marketing" },
+    { "key": "Depth", "value": "B2B AI · BFSI · Insurance" },
+    { "key": "Builds with", "value": "Clay · n8n · Apps Script · LLM APIs" },
+    { "key": "Base", "value": "Bengaluru · remote-ready" }
+  ],
   "capabilities": [
     "Growth strategy",
-    "Marketing",
-    "B2B SaaS",
-    "AI & automation",
     "Go-to-market",
+    "Account-based marketing",
+    "Partnerships",
+    "Content & SEO",
+    "AI & automation",
+    "B2B SaaS",
     "ESG & impact"
   ],
+
   "workTitle": "The receipts",
-  "workIntro": "A closer look at the roles where I have worked on commercial problems, growth systems and getting things moving.",
+  "workIntro": "Four roles. For each one: the problem, the move I made and what it produced.",
   "work": [
     {
       "title": "Agentic Universe",
-      "label": "B2B AI · Insurance · Growth",
+      "label": "B2B AI · Insurance · BFSI",
       "role": "Associate, Strategic Growth & Partnerships",
       "period": "Nov 2025 – present",
+      "note": "Joined as an AI Consultant Intern and moved to full-time in Aug 2026.",
       "summary": "Agentic Universe, formerly Formi, builds conversational agentic AI for insurance. My work has included shaping its entry into the BFSI vertical and developing the growth motion around target accounts.",
       "problem": "A conversational agentic AI company for insurance needed to enter a new vertical, BFSI, starting with the top-10 insurance accounts of India and Singapore.",
-      "move": "Developed the growth strategy for that entry, built an account-based outreach engine, and worked on partnerships with EY, KPMG and BCG.",
-      "result": "Built a pipeline of 50+ BFSI accounts, ₹2 Cr MRR pipeline and 7 proofs of concept.",
+      "move": "Wrote the growth strategy for that entry, built an account-based outreach engine in Apps Script and n8n, ran a 4-week demo-success programme, automated the sales-to-pre-sales handoff and worked on partnerships with EY, KPMG and BCG. I now also work on marketing: product launch, founder-led content and media outreach.",
+      "result": "50+ BFSI accounts in the pipeline, a ₹2 Cr MRR pipeline and 7 proofs of concept.",
       "metrics": [
         { "figure": "50+", "label": "BFSI accounts in pipeline" },
         { "figure": "₹2 Cr", "label": "MRR pipeline" },
-        { "figure": "7", "label": "proofs of concept" }
+        { "figure": "7", "label": "proofs of concept" },
+        { "figure": "25", "label": "accounts reached a week" }
       ],
-      "tools": ["Clay", "Apollo", "HubSpot", "n8n", "LinkedIn", "Google Apps Script"],
-      "tags": ["Growth strategy", "BFSI", "Partnerships", "Agentic AI"]
+      "tools": ["Clay", "Apollo", "HubSpot", "n8n", "Apps Script", "LinkedIn"]
     },
     {
       "title": "Thriftique",
@@ -40,78 +53,104 @@
       "role": "Ex-Founder & GTM Strategist",
       "period": "Nov 2024 – Aug 2025",
       "summary": "A student-focused sustainable fashion and thrift marketplace, pre-incubated at AIC-MUJ. I worked on building the venture and shaping its go-to-market direction.",
-      "tags": ["Founder experience", "GTM", "ESG", "Marketplace"]
+      "move": "Ran 100+ consumer interviews, shaped the 0-to-1 go-to-market and made the pricing, growth and acquisition recommendations.",
+      "result": "1,000+ users at launch and a community of 15K+.",
+      "metrics": [
+        { "figure": "100+", "label": "consumer interviews" },
+        { "figure": "1,000+", "label": "users at launch" },
+        { "figure": "15K+", "label": "community members" }
+      ]
     },
     {
       "title": "Sunstone",
       "label": "Education · Business development",
       "role": "Business Development Intern",
-      "period": "Jun 2024",
-      "tags": ["Business development"]
-    }
-  ],
-  "projectsTitle": "Research & projects",
-  "projectsIntro": "Work beyond the three roles above: research, independent builds and earlier projects. Some are completed chapters; others are pieces of work I continue to develop and document.",
-  "projects": [
-    {
-      "title": "AI as a Service (AIaaS)",
-      "label": "Market research",
-      "period": "Research publication",
-      "summary": "Published market research on AI as a Service, exploring the space as an emerging business and technology model.",
-      "tags": ["AI", "Market research", "Business models"]
+      "period": "Jun – Aug 2024",
+      "summary": "Built reporting in Excel and Power BI and ran outreach aimed at lifting lead conversion.",
+      "tools": ["Excel", "Power BI"]
     },
     {
-      "title": "GTM automation engine",
-      "label": "Automation · Account-based outreach",
-      "period": "Applied growth project",
-      "summary": "Built an account-based outreach engine using Google Apps Script to systematise prospecting and weekly account reach.",
-      "result": "The workflow reached 25 accounts a week.",
+      "title": "Content Pothos",
+      "label": "Content · SEO",
+      "role": "SEO Copywriter",
+      "period": "Jul – Sep 2023",
+      "summary": "Keyword research and on-page copy to grow organic reach.",
+      "move": "Researched 1,500+ keywords in SEMrush and Ahrefs and optimised on-page SEO across 60+ pages.",
+      "result": "+45% organic impressions, +30% monthly clicks, an 18% lower bounce rate and 25% longer sessions.",
       "metrics": [
-        { "figure": "25", "label": "accounts reached per week" }
+        { "figure": "+45%", "label": "organic impressions" },
+        { "figure": "+30%", "label": "monthly clicks" },
+        { "figure": "−18%", "label": "bounce rate" }
       ],
-      "tools": ["Google Apps Script", "Account-based outreach"],
-      "tags": ["GTM", "Automation", "Sales operations"]
+      "tools": ["SEMrush", "Ahrefs"]
+    }
+  ],
+
+  "projectsTitle": "The lab",
+  "projectsIntro": "Work beyond the day job: research, independent builds and earlier projects. Some are finished chapters; others I am still building.",
+  "projects": [
+    {
+      "title": "GTM automation engine",
+      "label": "Side project · Automation",
+      "featured": true,
+      "summary": "Enriches a list of accounts, scores each one against an ideal customer profile and drafts personalised outreach.",
+      "tools": ["Python", "Google Sheets", "LLM APIs"],
+      "link": { "label": "My GitHub", "url": "https://github.com/starvar7169" }
+    },
+    {
+      "title": "Gig Radar",
+      "label": "Side project · Automation",
+      "status": "Building now",
+      "summary": "Scans freelance communities and careers boards twice a week, logs each opportunity in Notion and checks its own scoring accuracy with evals.",
+      "tools": ["n8n", "Notion", "LLM APIs"]
+    },
+    {
+      "title": "Enterprise LLM API orchestration gateways",
+      "label": "B.Tech thesis",
+      "summary": "My thesis, on the gateways that sit between an enterprise and the LLM APIs it calls."
+    },
+    {
+      "title": "AI as a Service (AIaaS)",
+      "label": "Research publication",
+      "summary": "Published market research on AI as a Service, exploring the space as an emerging business and technology model."
+    },
+    {
+      "title": "Hybrid quantum-classical ML optimisation",
+      "label": "Research publication",
+      "summary": "Hybrid quantum-classical machine learning optimisation using GPU-accelerated variational circuits.",
+      "link": {
+        "label": "Read on ResearchGate",
+        "url": "https://www.researchgate.net/publication/397599793_Hybrid_Quantum-Classical_Machine_Learning_Optimization_using_GPU-Accelerated_Variational_Circuits"
+      }
     },
     {
       "title": "Dhi",
-      "label": "Earlier project · Enactus",
-      "period": "2023 – 2025",
-      "problem": "Rural communities can miss out on government schemes and access to basic financial knowledge.",
-      "move": "A SaaS platform designed to teach through gamified learning and connect people to healthcare facilities.",
-      "tags": ["Social impact", "SaaS", "Financial literacy", "Healthcare"],
-      "status": "Earlier project"
+      "label": "Enactus · 2023 – 2025",
+      "summary": "Rural communities can miss out on government schemes and basic financial knowledge. Dhi is a SaaS platform designed to teach through gamified learning and connect people to healthcare facilities."
     },
     {
       "title": "Parivartana",
-      "label": "Earlier project · Enactus",
-      "period": "2023 – 2025",
-      "problem": "Grade-7 plastic is difficult to recycle through conventional routes.",
-      "move": "Explored ways to turn the material into useful products, including coasters and laptop pouches.",
-      "tags": ["Circular economy", "ESG", "Product development"],
-      "status": "Earlier project"
-    },
-    {
-      "title": "Hybrid Quantum-Classical Machine Learning Optimization using GPU-Accelerated Variational Circuits",
-      "label": "Research publication",
-      "summary": "Research publication on hybrid quantum-classical machine learning optimisation using GPU-accelerated variational circuits.",
-      "tags": ["Machine learning", "Quantum computing", "Research"],
-      "link": {
-        "label": "View publication on ResearchGate",
-        "url": "https://www.researchgate.net/publication/397599793_Hybrid_Quantum-Classical_Machine_Learning_Optimization_using_GPU-Accelerated_Variational_Circuits"
-      }
+      "label": "Enactus · 2023 – 2025",
+      "summary": "Grade-7 plastic is hard to recycle through conventional routes. We explored ways to turn it into useful products, including coasters and laptop pouches."
     }
   ],
-  "caseStudiesTitle": "Case studies",
-  "caseStudiesIntro": "A growing body of work that shows how I break down business problems, evaluate the evidence and connect recommendations to execution. This section is part of the story now; individual case write-ups can be added over time.",
+
+  "caseStudiesTitle": "The playbook",
+  "caseStudiesIntro": "How I break down business problems, weigh the evidence and connect recommendations to execution.",
   "caseStudyPlaybook": {
     "count": "30",
-    "title": "The consulting playbook",
-    "summary": "A 30-case-study consulting playbook built around real data across insurance, enterprise AI, healthcare, sales and GTM, supply chain, customer experience, fintech and HR.",
+    "title": "case studies, built on real data",
+    "summary": "A consulting playbook across insurance, enterprise AI, healthcare, sales and GTM, supply chain, customer experience, fintech and HR.",
     "themes": ["Insurance", "Enterprise AI", "Healthcare", "Sales & GTM", "Supply chain", "CX", "Fintech", "HR"]
   },
-  "caseStudies": [],
-  "thinkingTitle": "Food for thought",
-  "thinkingIntro": "A few questions I keep coming back to. Not polished answers or definitive takes, just the business questions worth sitting with.",
+  "caseStudyAsk": {
+    "title": "Want one now?",
+    "body": "Write-ups go up one at a time. If you are hiring or scoping a project, ask and I will walk you through the case closest to your problem.",
+    "label": "Ask for a walkthrough"
+  },
+
+  "thinkingTitle": "Questions I keep asking",
+  "thinkingIntro": "Not polished answers. The business questions worth sitting with.",
   "thoughts": [
     {
       "question": "When a B2B pipeline slows down, is the problem really lead volume?",
@@ -126,50 +165,35 @@
       "note": "A worthwhile problem is only the beginning. The model also has to make sense for the people it serves, the people who pay and the people who deliver it."
     }
   ],
-  "mediumBlurb": "For longer notes, observations and essays:",
+  "mediumBlurb": "Longer notes and essays live on Medium.",
   "mediumUrl": "https://anoushka7169.medium.com",
+
   "pathTitle": "How I got here",
-  "pathIntro": "A few chapters that shaped how I think about growth, business building and the work behind both.",
+  "pathIntro": "The chapters that shaped how I think about growth and building businesses.",
   "timeline": [
-    {
-      "when": "2022",
-      "what": "Started a B.Tech in Data Science and Engineering at Manipal University Jaipur."
-    },
-    {
-      "when": "2023",
-      "what": "Joined Enactus and began working on Dhi and Parivartana."
-    },
-    {
-      "when": "Jun 2023",
-      "what": "Pothos · Content, SEO optimisation and copywriting."
-    },
-    {
-      "when": "Jun 2024",
-      "what": "Sunstone · Business Development Intern."
-    },
-    {
-      "when": "Nov 2024",
-      "what": "Thriftique · Ex-Founder & GTM Strategist."
-    },
-    {
-      "when": "Nov 2025",
-      "what": "Joined Agentic Universe (formerly Formi), initially as an AI Consultant Intern."
-    },
-    {
-      "when": "2026",
-      "what": "Completed my B.Tech and stepped into a full-time growth and partnerships role. What’s next? That chapter is still being written."
-    }
+    { "when": "2022", "what": "Started a B.Tech in Data Science and Engineering at Manipal University Jaipur." },
+    { "when": "2023", "what": "Joined Enactus: worked on Dhi and Parivartana, and later led PR." },
+    { "when": "Jul 2023", "what": "Content Pothos, SEO copywriting. The same month I became Head of Content at Turing Sapiens." },
+    { "when": "Jun 2024", "what": "Sunstone, business development intern." },
+    { "when": "Nov 2024", "what": "Thriftique, ex-founder and GTM strategist." },
+    { "when": "Nov 2025", "what": "Joined Agentic Universe (formerly Formi) as an AI Consultant Intern." },
+    { "when": "2026", "what": "Completed my B.Tech." },
+    { "when": "Aug 2026", "what": "Full-time as Associate, Strategic Growth & Partnerships." },
+    { "when": "Next", "what": "The next chapter is open, and it can start now.", "now": true }
   ],
+
   "contact": {
+    "kicker": "Good work starts with a conversation",
     "heading": "Let’s work on something meaningful.",
+    "highlight": "meaningful",
+    "urgency": "I am available now. A short email is the fastest way to reach me.",
     "links": [
-      { "label": "Email", "url": "mailto:anoushkavats@gmail.com", "primary": true },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b253" }
+      { "label": "Email me", "url": "mailto:anoushkavats71@gmail.com", "primary": true },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b253" },
+      { "label": "GitHub", "url": "https://github.com/starvar7169" },
+      { "label": "Medium", "url": "https://anoushka7169.medium.com" }
     ]
   },
-  "socials": [
-    { "label": "Medium", "url": "https://anoushka7169.medium.com" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/anoushka-vats-b9034b253" }
-  ],
-  "footerNote": "Built to evolve, not stay frozen."
+  "footerNote": "Built to evolve, not stay frozen.",
+  "version": "v2.0 · 2026-12-23"
 }
